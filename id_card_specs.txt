@@ -1,0 +1,355 @@
+=== Page 2 ===
+Action v2 Component / Feature Exact v3.0 Instruction & Rationale
+REMOVE Quiz Countdown Timers, 3-
+Attempt Lock, 5-Min Cooldown
+& 10% Hint XP Penalty
+Remove all stress and punishment mechanics. v3.0 is a
+learn-first RPG: zero timers, zero cooldowns, zero attempt
+locks; wrong answers immediately reveal the correct
+answer + short explanation.
+REMOVE Flat Quest Board
+(Main/Side/Daily tabs), Max-3
+Active Limit & Daily Reset
+Remove the flat Quest Board so players always navigate
+cleanly through the 3D World Levels & Sub-Level
+Crossroads.
+REMOVE Multi-Campus Switcher &
+Admin QR/Geofence/Report
+Bloat
+Focus cleanly on Daffodil International University (Daffodil
+Smart City). Streamline Admin CMS to Levels, Sub-Levels,
+Official Overview Cards, Departments, Clubs, Skills,
+Career Tracks & Analytics.
+REPURPOSE Mobile Bottom Nav (Home |
+Map | Journey | Quests
+| Profile)
+Transform into Home | 3D World (center
+highlighted) | Skills | Backpack | Profile.
+Surface Individual, Department & Batch Leaderboards from
+Home and Profile.
+REPURPOSE Discovery Passport →
+Evolving Virtual DIU ID Card
+Reuse passport UI to render a live collectible DIU Student ID
+Card upgrading through Applicant Pass → Admitted → Active
+Student → Department Skin → Club/Lab Stickers + PNG
+Share Card export.
+REPURPOSE Judge Demo Mode (Mock
+GPS/QR) → Judge Quick-
+Jump Drawer
+Replace mock GPS/QR triggers with a clearly badged Judge
+Quick-Jump drawer to toggle Applicant vs. Running mode or
+jump directly into any 3D zone (Admission, Dept Labs, Clubs,
+Skill Tree, Career Track).
+REPURPOSE Mission Step Engine → 2-
+Stage Learn-Then-Play
+Engine
+Refactor step rendering into: Stage 1: Overview / Roles &
+Rules Briefing Cards → Stage 2: Timer-Free Mini-
+Scenario / Quiz with instant correct-answer highlighting.
+KEEP AS-IS Core Tech, 3D Engine, Theme,
+Auth, MongoDB, XP Ledger &
+PWA
+Preserve React + TS + Vite + Tailwind + shadcn/ui, React
+Three Fiber + 2.5D fallback, color tokens, Express +
+MongoDB + Firebase Auth + existing .env,
+@diu.edu.bd Verified Student badge, idempotent XP
+ledger, Leaderboards, DELETE /api/me, and PWA shell.
+2. Core Gameplay Rules, Complete Level 0–7 & Deep Sub-Level Architecture
+2.1 Mandatory Non-Negotiable Gameplay Rules
+Dual-Entry Start Gate (Level 0): Players explicitly choose either Mode A: New Applicant (Start
+from Admission) to play sequentially from Level 1, OR Mode B: Running DIU Student (Skip
+Admission) to auto-bypass Levels 1–2, select their Department + Current Year (1st–4th), and
+drop directly into Level 3 (Department Hub). Admission & Portal info remain accessible anytime
+inside the Survival Backpack.
+Overview / Roles & Rules First (Mandatory Stage 1): Every single Level and Sub-Level MUST
+display 2–4 concise, swipeable Virtual Senior NPC Briefing Cards covering the zone's overview,
+official rules, and student roles (10–15 seconds per card) before unlocking any question or mini-
+challenge.
+DIU QUEST v3.0 — Complete Master Migration Blueprint & Antigravity Prompt Pack Page 2 of 20
+=== Page 3 ===
+Timer-Free, Instant-Learning Feedback (Mandatory Stage 2): NEVER show a countdown
+timer, attempt limit lock, or retry cooldown anywhere. When a player picks a wrong answer,
+immediately highlight their selection in soft red, highlight the correct answer in Quest Lime
+(#A3F36B), and display a concise 1–2 sentence explanation (with EN | বাংলা  toggle) so learning
+stays effortless.
+Hybrid Progression (Sequential Spine + Open Branching Crossroads): Core chapters
+progress step-by-step along the 3D world, punctuated by free-choice 3D intersections where
+players walk to any Department, Campus Life Hub (Labs, Clubs, Halls, Zoo, Food Court, Mosque,
+Sports), or Career Track in any order.
+2.2 Master Level Flow (Complete Levels 0 to 7)
+All 8 playable stages of DIU QUEST 3.0 are defined below—covering sequential onboarding, 7-
+department specialization, 7-way open campus life exploration, Year 1–4 skill mastery, career
+roadmap building, and the Campus Legend finale.
+Level Zone Name Flow Type Overview + Interactive Challenge Reward & Virtual
+ID Upgrade
+Level
+0
+Start Gate Dual Entry Pick New Applicant vs. Running Student; optional
+30-sec Department & Club Matchmaker
+Starter Applicant
+Pass or Running
+Student ID
+Level
+1
+Admission
+Gate
+Sequential
+(Mode A)
+Official DIU eligibility & document overview →
+Pack Required Documents mini-game + timer-
+free check
++120 XP •
+Admitted Stamp
+Level
+2
+Payment &
+Registration
+Sequential
+(Mode A)
+Payment channels, Student Portal, BLC & waiver
+overview → Order the Registration Steps puzzle
++ "What If?" NPC scenario
++140 XP • Active
+Student Seal
+Level
+3
+Department
+Hub
+Branch
+Choice (1 of
+7)
+Select SWE, CSE, BBA, EEE, NFE, LAW, or
+Pharmacy → Department Sub-Levels
+(Curriculum Overview, Domain Mini-Challenge &
+Real Labs Exploration)
++160 XP •
+Department ID
+Skin & 3D Hoodie
+Trim
+Level
+4
+Open
+Campus Hub
+Free 7-Way
+Choice
+Visit Official Labs, Expanded Clubs Hub,
+Residential Halls (YKSG-1/2/3 & RASG-1/2),
+Zoo & Green Zone, Food Court & Green
+Garden, Central Mosque, and Sports in any
+order
++100 XP/zone •
+Collectible ID
+Stickers
+Level
+5
+Year 1–4 Skill
+Tree
+Branching
+RPG
+Department-tailored Technical/Domain + Non-
+Technical skills by Year 1–4 + Senior Trap
+Warnings + interactive CGPA/Waiver planner
++50 XP/skill • 3D
+Character Skill
+Aura
+Level
+6
+Career
+Roadmap
+Track
+Choice +
+Boss
+Pick Dream Career Track inside chosen
+department → Build Graduation Portfolio Loadout
++ Career Boss Scenario
++200 XP • Career
+Pathfinder Title
+DIU QUEST v3.0 — Complete Master Migration Blueprint & Antigravity Prompt Pack Page 3 of 20
+=== Page 10 ===
+3.7 Pharmacy (B.Pharm. Hons.)
+Stage Technical / Lab Skills (Branch
+A)
+Non-Technical Skills
+(Branch B)
+Portfolio Goal, Club/Lab Link
+& Career Tracks
+1st Year
+(Foundation)
+Inorganic & physical pharmacy
+lab techniques, human
+anatomy/physiology basics,
+glassware/chemical safety,
+pharmaceutical calculations
+Strict lab safety &
+precision discipline,
+scientific record
+keeping, English
+communication, ethical
+mindset
+Goal: Verified wet-lab safety &
+compounding logbook.
+Link: Labs 703 & 704
+(Inspiration Building), DIU
+Health Club.
+2nd Year
+(Pharmaceutical
+Sciences)
+Pharmaceutical microbiology,
+pharmacognosy &
+phytochemistry, medicinal
+chemistry, pharmacology
+fundamentals, basic
+UV/chromatography analysis
+Scientific poster
+presentation,
+teamwork in lab
+assays, patient-safety
+awareness, pharma
+event volunteering
+Goal: 1 medicinal plant/assay
+poster at DIU Pharma Fest.
+Link: Microbiology (602),
+Pharmacognosy (603),
+Pharmacology (702) & Animal
+House (701).
+3rd & 4th Year
+(Clinical &
+Industrial)
+Biopharmaceutics &
+pharmacokinetics, HPLC/FTIR
+pharmaceutical analysis, dosage
+formulation & cosmetology,
+cGMP/QA/QC compliance,
+CADD/dry-lab basics & PCB
+Grade-A prep
+In-plant factory
+etiquette, patient
+counseling, regulatory
+affairs writing, career-
+expo interviewing
+Career Tracks: Industrial
+QA/QC & Production
+Pharmacist • Pharmaceutical
+R&D & Formulation Scientist •
+Hospital / Clinical Pharmacist •
+Regulatory Affairs & Product
+Management (PMD)
+Specialist.
+4. Upgraded 3D Gaming Interface & 8 Interactive UX Power-Ups
+4.1 Core 3D Gaming Interface Architecture
+3D Interactive Campus Crossroads World (React Three Fiber): Stylized 3D diorama world
+featuring iconic low-poly landmark islands—Start Gate, Admission Gate, Payment & Registration
+Plaza, 7-Department Hub (with zoomable SWE/CSE/BBA/EEE/NFE/LAW/Pharmacy Lab sub-
+zones), Open Campus Clubs Arena (Technical & Non-Technical Gateways), Residential Halls
+(YKSG-1/2/3 & RASG-1/2), DIU Zoo / Bonomaya Green Zone, Food Court & Green Garden, DIU
+Central Mosque, Sports Ground, Skill Tree Tower, and Career Legend Summit. Glowing animated
+paths highlight unlocked routes; clicking any fork smoothly flies the camera and walks the explorer
+character along the path.
+Translucent RPG Game HUD: Top-left clickable Virtual DIU ID Card mini-pill (avatar, level, XP
+bar, rank, department accent); top-right Mode Switcher / EN- বাংলা  Toggle / Sound FX Toggle /
+Survival Backpack; bottom compact Active Objective Banner and 5-item mobile nav (Home |
+3D World (center) | Skills | Backpack | Profile).
+Virtual Senior Guide (NPC Mentor) & Swipe Briefing Cards: Friendly mentor companion
+presenting each Level and Sub-Level in 2–4 swipeable Overview/Roles cards, plus "Senior
+Secrets & 1st-Year Traps to Avoid" callouts.
+Evolving Virtual DIU Student ID Card: Upgrades visually as chapters clear—border frame, 7-
+department theme/emblem skin, Hall/Club/Lab/Zoo/Food/Mosque/Sports stickers, and Shareable
+PNG export.
+DIU QUEST v3.0 — Complete Master Migration Blueprint & Antigravity Prompt Pack Page 10 of 20
+=== Page 17 ===
+PART 1 — ROLE & SURGICAL CLEANUP / PRESERVATION RULES
+You are a senior game UX architect, React Three Fiber 3D graphics engineer, full-stack TypeScript developer,
+and QA lead. Read the attached completely and treat it as the Single Source of Truth to surgically migrate our
+existing repository into . • React + TypeScript + Vite + Tailwind + shadcn/ui, React Three Fiber 3D engine + 2.5D
+fallback, color tokens (#101B2D, #1E3148, #A3F36B, #53B8FF), Express + MongoDB + Firebase Auth +
+existing , Verified badge, idempotent XP ledger (), Leaderboards, , and PWA shell. • Leaflet 2D map, MapTiler
+tiles, Fog of War, mandatory GPS geofence (30m), QR camera scanner, quiz countdown timers, 3-attempt
+locks, 5-min cooldowns, 10% hint XP penalties, flat Quest Board + max-3 active limit + daily resets, multi-
+campus switcher, and Admin QR/Geofence/Report clutter. • Bottom nav → ; Discovery Passport → Evolving
+Virtual DIU ID Card; Demo Mode → Judge Quick-Jump Drawer; Mission Engine → 2-Stage Overview-First &
+Timer-Free Engine. DIU_QUEST_v3_Complete_Master_Migration_Blueprint.pdfDIU QUEST v2DIU
+QUEST 3.0 — 3D Interactive Campus Life, Onboarding & Career RPG
+KEEP UNTOUCHED:.env@diu.edu.bdround(100 * L^1.5)DELETE /api/me
+CLEANLY REMOVE:
+REPURPOSE:Home | 3D World (center) | Skills | Backpack | Profile
+PART 2 — COMPLETE LEVEL 0–7, 7 DEPARTMENTS & OFFICIAL SUB-LEVEL ARCHITECTURE
+• Dual-Entry Gate (Level 0): Players choose Start from Admission (New Applicant) (Levels 1 → 7
+sequentially with open hubs) OR Running DIU Student (auto-bypasses Levels 1–2, picks Department +
+Year 1–4, starts at Level 3).
+• Complete 8 Levels (0–7): Start Gate → Admission Gate → Payment & Registration → Department Hub (7
+Departments: SWE, CSE, BBA, EEE, NFE, LAW, Pharmacy) → Open Campus Hub (7 Free-Choice Zones:
+Official Labs, Expanded Clubs Hub, Male YKSG-1/2/3 & Female RASG-1/2 Halls, Zoo & Bonomaya Green
+Zone, Food Court & Green Garden, DIU Central Mosque, Sports) → Year 1–4 RPG Skill Tree → Career
+Roadmap Crossroads → Campus Legend Finale.
+• Seed All 7 Departments & Verified Labs/Clubs: Seed the exact Section 2.3, 2.4 & Section 3 tables for SWE,
+CSE, BBA, EEE, NFE (Food Analytical 1–2, Processing 1–2, Microbiology, Nutritional Assessment, Amar Food
+Lab + NFE Club), LAW (DIU Moot Court Room, Legal Archive + DMCS), and Pharmacy (Inspiration Building
+Labs 601–606, 701–706 + Pharma Career Expo/Health Club), plus all Technical (CPC 4 Wings, AIRIS,
+DIUSEC, SQA, IEEE, Robotics, etc.) and Non-Technical Clubs.
+PART 3 — MANDATORY OVERVIEW-FIRST, TIMER-FREE RULES & 8 UX POWER-UPS
+• OVERVIEW / ROLES FIRST + NO TIMER + INSTANT CORRECT ANSWER: Every Level and Sub-Level
+MUST show 2–4 swipeable Virtual Senior NPC Overview / Roles & Rules cards BEFORE any question or mini-
+challenge. NEVER display any countdown timer, attempt lock, or cooldown. On any wrong answer, immediately
+highlight the correct answer in Quest Lime (#A3F36B) with a concise explanation (supporting EN | বাংলা
+toggle).
+• 3D Gaming Interface & All 8 Power-Ups: Upgrade the React Three Fiber 3D scene (lazy-loaded, ≤ 2 MB
+GLB / procedural fallback + automatic 2.5D/Reduced-Motion fallback) with translucent RPG HUD, muteable
+Web Audio SFX, particle bursts, and all 8 power-ups: (1) 30-sec 7-Dept & Club Matchmaker; (2) Branching
+"What If?" NPC dialogues; (3) 3D Sub-Zone camera fly-in + breadcrumb + pulsing "Guide Me Next" compass;
+(4) Visible 3D explorer gear upgrades & dim-to-vibrant island illumination; (5) Exportable "My 4-Year DIU Action
+Plan"; (6) Interactive CGPA & Waiver Goal Planner; (7) 1-tap Bookmarking into Backpack Saved Notes (offline
+PWA cached); (8) EN | বাংলা  toggle.
+DIU QUEST v3.0 — Complete Master Migration Blueprint & Antigravity Prompt Pack Page 17 of 20
+=== Page 18 ===
+PART 4 — OFFICIAL DIU WEBSITE SOURCING, CREDENTIALS & TESTING DISCIPLINE
+• Source all DIU institutional facts strictly from daffodilvarsity.edu.bd,
+studentshub.daffodilvarsity.edu.bd, hall.daffodilvarsity.edu.bd,
+admission.daffodilvarsity.edu.bd, studentportal.diu.edu.bd, and
+elearn.daffodilvarsity.edu.bd with sourceUrl, verifiedBy, and verificationStatus
+on every seeded document. NEVER fabricate exact BDT tuition fees or waiver cutoffs—mark unverified figures
+needs_official_verification in docs/DIU_OFFICIAL_CONTENT_CHECKLIST.md.
+• Before any step requiring .env keys or external assets, STOP and ask me first. Never commit real secrets.
+• Build STRICTLY step-by-step across Steps 0–7 in Section 10. After EVERY step, run a testing loop
+(TypeScript checks, builds, automated tests, and local E2E verification) until 100% passing before stopping for
+my review.
+PART 5 — START WITH STEP 0 (MIGRATION AUDIT & CLEANUP PLAN) ONLY
+Inspect the existing v2 repository without modifying any files yet. Report: (a) exact v2 files/routes/packages to
+remove, (b) exact v2 files to repurpose/keep, (c) whether live web fetch from daffodilvarsity.edu.bd is
+available, and (d) your execution plan for Steps 1–7 covering all 7 departments and Levels 0–7. STOP and wait
+for my approval.
+10. Step-by-Step Build Prompts (Steps 1–7) & Final Handoff Checklist
+After approving Step 0, send these 7 focused prompts strictly one by one. Verify the testing loop
+report and browser preview before advancing.
+Step Exact Prompt to Copy & Send to Antigravity
+Step 1
+Clean v2
+Removal,
+New Schema
+& Official DIU
+Seed
+"Step 0 approved. Execute Step 1 ONLY: Cleanly remove obsolete v2 files/packages (Leaflet 2D
+map, GPS/QR screens & routes, quiz timers/cooldowns/attempt locks/hint penalties, flat Quest
+Board, multi-campus switcher) while preserving Auth, MongoDB, XP ledger, 3D core, and `.env`.
+Add the v3.0 MongoDB models, unique/compound indexes, and REST APIs for `worldLevels`
+(complete Levels 0–7), `subLevels`, `departments` (all 7: SWE, CSE, BBA, EEE, NFE, LAW,
+Pharmacy with verified Labs & sub-quests), `clubs` (expanded official Technical & Non-Technical
+clubs including DIU CPC 4 Wings, DMCS, NFE Club, Pharma Club, AIRIS, DIUSEC, SQA, Band
+Society, YES Club), Residential Halls (`YKSG-1/2/3`, `RASG-1/2`), Zoo/Bonomaya Green Zone,
+Food Court & Green Garden, Central Mosque, `skillNodes`, `userSkillProgress`, `careerTracks`,
+and `backpackGuides` with `en`/`bn` fields and official DIU `sourceUrl` provenance. Build an
+idempotent seed script + `docs/DIU_OFFICIAL_CONTENT_CHECKLIST.md`, run TypeScript +
+build + API tests in a loop until 100% green, and stop for review."
+Step 2
+Dual-Entry
+Gate,
+Matchmaker
+& Evolving
+DIU ID
+"Step 1 approved. Execute Step 2 ONLY: Update mobile bottom navigation to `Home | 3D World
+(center) | Skills | Backpack | Profile` and desktop sidebar. Build Level 0 Dual-Entry Gate (`Start
+from Admission` vs. `Running DIU Student` auto-bypassing Levels 1–2), the 30-second **7-
+Department & Club Matchmaker**, and the **Evolving Virtual DIU Student ID Card**
+(repurposing Passport UI with stage upgrades, 7 department themes, sticker slots, and PNG
+Share Card export). Run TypeScript, build, and E2E persistence tests until 100% passing, then
+stop for review."
+DIU QUEST v3.0 — Complete Master Migration Blueprint & Antigravity Prompt Pack Page 18 of 20
