@@ -47,14 +47,15 @@ export const AdminAnalyticsTab: React.FC<{ campusId: string }> = ({ campusId }) 
     );
   }
 
-  const metrics = analytics?.metrics || {
-    totalPlayers: 0,
-    activeAttempts: 0,
-    totalCompletions: 0,
-    totalXp: 0,
-    completionRate: 100,
-    pendingReports: 0,
-    activeLocations: 0,
+  const rawMetrics = analytics?.metrics || {};
+  const metrics = {
+    totalPlayers: rawMetrics.totalPlayers ?? 0,
+    activeAttempts: rawMetrics.activeAttempts ?? 0,
+    totalCompletions: rawMetrics.totalCompletions ?? 0,
+    totalXp: rawMetrics.totalXp ?? 0,
+    completionRate: rawMetrics.completionRate ?? 100,
+    pendingReports: rawMetrics.pendingReports ?? 0,
+    activeLocations: rawMetrics.activeLocations ?? rawMetrics.totalLevels ?? 0,
   };
 
   return (

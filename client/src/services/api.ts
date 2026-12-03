@@ -1,6 +1,27 @@
 import { auth } from '@/lib/firebase';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const PRODUCTION_API_URL = 'https://diu-quest.onrender.com/api';
+
+function resolveApiBaseUrl(): string {
+  const envUrl = (import.meta.env.VITE_API_URL || '').trim();
+  const isLocalHost =
+    typeof window !== 'undefined' &&
+    (window.location.hostname === 'localhost' ||
+      window.location.hostname === '127.0.0.1' ||
+      window.location.hostname.startsWith('192.168.'));
+
+  // On deployed origins (e.g. Vercel), never fall back to localhost
+  if (typeof window !== 'undefined' && !isLocalHost) {
+    if (envUrl && !envUrl.includes('localhost') && !envUrl.includes('127.0.0.1')) {
+      return envUrl.replace(/\/+$/, '');
+    }
+    return PRODUCTION_API_URL;
+  }
+
+  return (envUrl || 'http://localhost:5000/api').replace(/\/+$/, '');
+}
+
+const API_BASE_URL = resolveApiBaseUrl();
 
 export type DemoRole = 'student' | 'judge' | 'admin' | 'campus_admin' | 'super_admin' | 'superadmin';
 

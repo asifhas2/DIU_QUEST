@@ -42,7 +42,9 @@ export async function getAnalytics(_req: AuthenticatedRequest, res: Response): P
     const [
       totalPlayers,
       totalCompletions,
+      activeAttempts,
       xpAgg,
+      popularMissions,
       totalLevels,
       totalDepartments,
       totalClubs,
@@ -51,8 +53,15 @@ export async function getAnalytics(_req: AuthenticatedRequest, res: Response): P
     ] = await Promise.all([
       User.countDocuments({ deletedAt: null }),
       UserProgress.countDocuments({ status: 'completed' }),
+      UserProgress.countDocuments({ status: { $in: ['available', 'in_progress'] } }),
       XpTransaction.aggregate([
         { $group: { _id: null, totalXp: { $sum: '$amount' } } },
+      ]),
+      UserProgress.aggregate([
+        { $match: { status: 'completed' } },
+        { $group: { _id: '$nodeId', count: { $sum: 1 } } },
+        { $sort: { count: -1 } },
+        { $limit: 5 },
       ]),
       WorldLevel.countDocuments(),
       Department.countDocuments(),
@@ -62,18 +71,26 @@ export async function getAnalytics(_req: AuthenticatedRequest, res: Response): P
     ]);
 
     const totalXp = xpAgg[0]?.totalXp || 0;
+    const totalAttempts = totalCompletions + activeAttempts;
+    const completionRate =
+      totalAttempts > 0 ? Math.round((totalCompletions / totalAttempts) * 100) : 100;
 
     res.json({
       metrics: {
         totalPlayers,
+        activeAttempts,
         totalCompletions,
+        completionRate,
         totalXp,
         totalLevels,
+        activeLocations: totalLevels,
+        pendingReports: 0,
         totalDepartments,
         totalClubs,
         totalSkills,
         totalCareers,
       },
+      popularMissions,
       verifiedOfficialSource: 'https://daffodilvarsity.edu.bd',
     });
   } catch (err: any) {
